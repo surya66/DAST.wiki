@@ -1,6 +1,6 @@
-* Information Leakage
-**sensitive information
-***Internal IP addresse
-**Error Call stack 
+* Information Leakage  
+1. sensitive information  
+1. Internal IP address   
+1. Error Call stack    
 
   
